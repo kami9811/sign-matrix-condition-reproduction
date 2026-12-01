@@ -2,6 +2,7 @@
 
 from collections import Counter
 from fractions import Fraction as F
+from hashlib import sha256
 from itertools import combinations_with_replacement, product
 from math import isqrt, prod
 from pathlib import Path
@@ -10,6 +11,31 @@ import sys
 from analyse import char, matrix
 
 R = F(17, 8)
+
+
+
+# Byte order is the output order of stock geng 2.9.1 and of analyse.py grow.
+CENSUS_FILES = {
+    "input8.g6": (1044, "3c9d236c155206869769a6fdec67a879f31a8e1b5b772d765d384449fa6b5882"),
+    "input9.g6": (12346, "6b740e1c1ec4f6c7d5539e2e236da0f1ad6aa3120d534590b0ea1f09ddc0b345"),
+    "input10.g6": (274668, "ce9c5d4d27c8e55de5f0c6348ec781a650382e16bdff26b6c3418fa00a9cfcf9"),
+    "11-input.g6": (512, "da20448981894b361255609ac3486fc6271aef06bdcf1aff5cdf4571f3fb5874"),
+    "8.g6": (3, "059b2d8b8317bd74b478ce1d19c8f720a214f933426a4e1af1ee810e57a9f8ca"),
+    "9.g6": (2, "ff76b75b6ad0ab6af625599287540396bd3a46b1927f9866cffc05f2803047ac"),
+    "10.g6": (1, "9cd586d716e937222c9d847a5959c402b3f3a7633ecfa468033d123eed24f6de"),
+    "11.g6": (0, "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"),
+}
+
+
+def check_census_file(path):
+    data = path.read_bytes()
+    expected_count, expected_digest = CENSUS_FILES[path.name]
+    count = len(data.splitlines())
+    if count != expected_count or sha256(data).hexdigest() != expected_digest:
+        raise SystemExit(
+            f"{path.name}: expected {expected_count} records and SHA-256 "
+            f"{expected_digest}, got {count} and {sha256(data).hexdigest()}"
+        )
 
 
 def reduction():
@@ -96,6 +122,9 @@ def check_witness(path):
 
 
 if __name__=="__main__":
+    directory = Path(sys.argv[1])
+    for name in CENSUS_FILES:
+        check_census_file(directory / name)
     reduction()
-    verify_counts(Path(sys.argv[1]))
+    verify_counts(directory)
     check_witness(Path(sys.argv[2]))

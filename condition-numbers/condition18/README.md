@@ -57,3 +57,5 @@ The verifier calculates the characteristic polynomials of all survivors using in
 The only possibility strictly below \(17/8\) that can have a sign factor has squared condition number 2. Together with the explicit witness this gives the exact minimum.
 
 Run `./replay.sh /path/to/geng` to reproduce the graph census and exact spectral and witness checks. The enumeration uses a C++17 compiler supporting 128-bit integers and nauty's standard `geng`.
+
+The replay checks the counts and SHA-256 digests of the three stock geng 2.9.1 graph6 streams (1,044, 12,346 and 274,668 records), the 512 one-vertex extensions, and all four retained streams before reporting the bound. A dropped or changed record makes the replay fail. Floating-point proposals do not enter the file digests.
