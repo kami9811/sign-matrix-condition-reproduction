@@ -1,0 +1,3 @@
+graphs=141230 positive=141230 square=123 ratio-rejected=123 retained=0
+graphs=137366 positive=137366 square=106 ratio-rejected=106 retained=0
+graphs=149 positive=149 square=7 ratio-rejected=6 retained=1

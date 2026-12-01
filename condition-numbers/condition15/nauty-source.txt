@@ -1,0 +1,4 @@
+archive nauty2_9_1.tar.gz
+URL https://pallini.di.uniroma1.it/nauty2_9_1.tar.gz
+SHA256 488fa906d10a372c72d2364c5dee48e0f7307004fbe52c2bce50c52de8cd873e
+Configure extracted source with ./configure before running run.sh.

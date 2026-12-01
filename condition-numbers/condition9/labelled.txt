@@ -1,0 +1,11 @@
+order tested nonpositive ratio retained
+1 1 0 0 1
+2 2 0 0 2
+3 8 0 1 7
+4 56 0 18 38
+5 608 0 420 188
+6 6016 0 5940 76
+7 4864 0 4632 232
+8 29696 0 29142 554
+9 141824 0 140878 946
+empty 1, four-edge matching 945

@@ -1,0 +1,14 @@
+8 tested 1044, nonpositive 0, ratio 1041, retained 3
+9 tested 12346, nonpositive 0, ratio 12344, retained 2
+10 tested 274668, nonpositive 1, ratio 274666, retained 1
+11 tested 512, nonpositive 0, ratio 512, retained 0
+core 8 {(8, 8, 8, 8, 8, 8, 8, 16): 1, (6, 6, 6, 8, 10, 12, 12, 12): 2}
+core 9 {(8, 8, 8, 8, 8, 8, 8, 8, 17): 1, (6, 6, 6, 6, 9, 12, 12, 12, 12): 1}
+core 10 {(6, 6, 6, 6, 6, 12, 12, 12, 12, 12): 1}
+split 9 9 squared condition 2 square determinant True
+split 9 9 squared condition 17/6 square determinant False
+split 9 9 squared condition 17/8 square determinant True
+split 10 8 squared condition 8/3 square determinant True
+split 10 8 squared condition 2 square determinant False
+global lower bound for squared condition 2
+explicit sign witness gives squared condition ratio 2

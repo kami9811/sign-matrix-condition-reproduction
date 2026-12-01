@@ -1,0 +1,5 @@
+# q	index	A	B
+# Integers encode bits at field elements written as base-p coefficients low to high.
+# F49: p=7, polynomial t^2+1. F81: p=3, polynomial t^4+t+2.
+49	16	516611718055168	220387296979478
+81	16	669411784663466326725089	2305660581270278731090587

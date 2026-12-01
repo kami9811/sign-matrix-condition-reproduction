@@ -1,0 +1,3 @@
+Copyright 2026 Yuta Kawakami. All rights reserved for the author’s original material.
+
+External software retains its original license. The graph6 enumeration provenance and the external nauty package are documented in condition-numbers/VERIFICATION.md.

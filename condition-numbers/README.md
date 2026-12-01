@@ -1,0 +1,2 @@
+# Proofs and certificates
+The main results are the general lower bound in [condition26/general.md](condition26/general.md), its thirteen attained orders in [condition-paley](condition-paley/README.md) and [condition50](condition50/README.md), and the [order-18 optimum](condition18/README.md) and [two-orbit classification](condition18/classification/README.md). See [condition-replay-7-15.md](condition-replay-7-15.md) for smaller orders and [condition-groups](condition-groups/README.md) for six strict improvements. Instructions are in [VERIFICATION.md](VERIFICATION.md).
